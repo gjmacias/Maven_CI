@@ -18,7 +18,7 @@ jobs:
         with:
           java-version: 17
           distribution: 'temurin'
-        cache: maven
+          cache: maven
 
       # Step 2: Build con Maven
       - name: Build with Maven
