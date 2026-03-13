@@ -24,7 +24,7 @@ jobs:
       - name: Build with Maven
         run: |
           cd maven
-          mvn -B package --file pom.xml
+          mvn -B package
 
       # Step 3 (opcional): Actualizar grafo de dependencias
       - name: Update dependency graph
