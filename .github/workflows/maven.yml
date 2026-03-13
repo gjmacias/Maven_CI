@@ -32,4 +32,6 @@ jobs:
 
       # Step 4 (opcional): Actualizar grafo de dependencias
       - name: Update dependency graph
-        run: mvn dependency:tree
+        run: |
+          cd maven
+          mvn dependency:tree
